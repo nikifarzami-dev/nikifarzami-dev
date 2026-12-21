@@ -32,12 +32,19 @@
 
 <h3>GITHUB ANALYTICS</h3>
 
-<img width="100%" src="https://gitshine.com/card/nikifarzami-dev?layout=week&theme=tokyonight" alt="Weekly Activity"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=%E2%9C%A6%20%C2%B7%20%E2%98%84%20%C2%B7%20%E2%9C%A7%20%C2%B7%20%E2%9C%A6%20%C2%B7%20%E2%98%84%20%C2%B7%20%E2%9C%A7&fontSize=26&fontColor=34D399&animation=twinkling" alt=""/>
 
 <p>
-  <img width="49%" src="https://gitshine.com/card/nikifarzami-dev?layout=languages&theme=tokyonight" alt="Top Languages"/>
-  <img width="49%" src="https://gitshine.com/card/nikifarzami-dev?layout=repos&theme=tokyonight" alt="Top Repositories"/>
+  <img width="49%" src="https://gitshine.com/card/nikifarzami-dev?layout=week&theme=tokyonight" alt="Weekly Activity"/>
+  <img width="49%" src="https://gitshine.com/card/nikifarzami-dev?layout=rank&theme=tokyonight" alt="Profile Rank"/>
 </p>
+
+<p>
+  <img width="49%" src="https://gitshine.com/card/nikifarzami-dev?layout=compact&theme=tokyonight" alt="Contribution Streak"/>
+  <img width="49%" src="https://gitshine.com/card/nikifarzami-dev?layout=languages&theme=tokyonight" alt="Top Languages"/>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=50&text=%E2%9C%A6%20%C2%B7%20%E2%98%84%20%C2%B7%20%E2%9C%A7%20%C2%B7%20%E2%9C%A6%20%C2%B7%20%E2%98%84%20%C2%B7%20%E2%9C%A7&fontSize=26&fontColor=34D399&animation=twinkling" alt=""/>
 
 <img src="https://komarev.com/ghpvc/?username=nikifarzami-dev&style=for-the-badge&color=059669&label=PROFILE+VIEWS" alt="Profile views"/>
 
@@ -47,39 +54,65 @@
 
 ## 🏆 Skills
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:064E3B,50:34D399,100:FBBF24&height=3" alt=""/>
+
 <table align="center">
 <tr>
 <td align="center" width="33%">
-<img width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter"/>
-<br/><strong>Flutter</strong>
-<br/><sub>Cross-platform Apps</sub>
+<br/>
+<img width="72" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter"/>
+<h3>Flutter</h3>
+<img src="https://img.shields.io/badge/MOBILE-0EA5E9?style=for-the-badge&labelColor=022C22&logo=flutter&logoColor=white" alt="MOBILE"/>
+<br/><br/>
+<kbd>Cross-platform</kbd> <kbd>Responsive UI</kbd>
+<br/><br/>
 </td>
 <td align="center" width="33%">
-<img width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart"/>
-<br/><strong>Dart</strong>
-<br/><sub>App Logic</sub>
+<br/>
+<img width="72" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart"/>
+<h3>Dart</h3>
+<img src="https://img.shields.io/badge/LANGUAGE-0284C7?style=for-the-badge&labelColor=022C22&logo=dart&logoColor=white" alt="LANGUAGE"/>
+<br/><br/>
+<kbd>Async</kbd> <kbd>OOP</kbd>
+<br/><br/>
 </td>
 <td align="center" width="33%">
-<img width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/>
-<br/><strong>Python</strong>
-<br/><sub>Flask Web Apps</sub>
+<br/>
+<img width="72" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/>
+<h3>Python</h3>
+<img src="https://img.shields.io/badge/BACKEND-2563EB?style=for-the-badge&labelColor=022C22&logo=python&logoColor=white" alt="BACKEND"/>
+<br/><br/>
+<kbd>Flask</kbd> <kbd>Scripting</kbd>
+<br/><br/>
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
-<img width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
-<br/><strong>JavaScript</strong>
-<br/><sub>Interactive Web</sub>
+<br/>
+<img width="72" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+<h3>JavaScript</h3>
+<img src="https://img.shields.io/badge/WEB-D97706?style=for-the-badge&labelColor=022C22&logo=javascript&logoColor=white" alt="WEB"/>
+<br/><br/>
+<kbd>Interactive UI</kbd> <kbd>ES6+</kbd>
+<br/><br/>
 </td>
 <td align="center" width="33%">
-<img width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"/>
-<br/><strong>Docker</strong>
-<br/><sub>Containers</sub>
+<br/>
+<img width="72" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"/>
+<h3>Docker</h3>
+<img src="https://img.shields.io/badge/DEVOPS-0891B2?style=for-the-badge&labelColor=022C22&logo=docker&logoColor=white" alt="DEVOPS"/>
+<br/><br/>
+<kbd>Containers</kbd> <kbd>Compose</kbd>
+<br/><br/>
 </td>
 <td align="center" width="33%">
-<img width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git & GitHub"/>
-<br/><strong>Git & GitHub</strong>
-<br/><sub>Collaboration</sub>
+<br/>
+<img width="72" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git & GitHub"/>
+<h3>Git & GitHub</h3>
+<img src="https://img.shields.io/badge/WORKFLOW-EA580C?style=for-the-badge&labelColor=022C22&logo=git&logoColor=white" alt="WORKFLOW"/>
+<br/><br/>
+<kbd>Branching</kbd> <kbd>Pull Requests</kbd>
+<br/><br/>
 </td>
 </tr>
 </table>
@@ -88,20 +121,21 @@
 
 ## 🤝 Featured Work
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
-<img src="https://img.shields.io/badge/NETLEARN-Flutter-10B981?style=for-the-badge&labelColor=022C22" alt="NetLearn"/>
-<br/><strong>Computer Networks Learning App</strong>
-<br/><sub>Lessons • Subnet Tools • Analytics</sub>
-</td>
-<td align="center" width="50%">
-<img src="https://img.shields.io/badge/LIBRARY_SYSTEM-Flask-F59E0B?style=for-the-badge&labelColor=022C22" alt="Library System"/>
-<br/><strong>Library Management</strong>
-<br/><sub>Roles • Loans • 3D Bookshelf</sub>
-</td>
-</tr>
-</table>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:064E3B,50:34D399,100:FBBF24&height=3" alt=""/>
+
+<div align="center">
+
+<a href="https://github.com/nikifarzami-dev?tab=repositories">
+  <img width="100%" src="https://gitshine.com/card/nikifarzami-dev?layout=repos&theme=tokyonight" alt="Top Repositories"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/nikifarzami-dev?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-059669?style=for-the-badge&logo=github&logoColor=white&labelColor=022C22" alt="Explore all repositories"/>
+</a>
+
+</div>
 
 ---
 
